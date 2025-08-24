@@ -66,3 +66,12 @@ input {
     font-weight: 400;
 
 }
+.fight {
+    display: flex;
+    align-items: center;
+    margin-top: 70vh;
+    padding: 10%;
+    opacity: 0.5;
+    color: black;
+    font-size: 18px;
+}
